@@ -17,7 +17,9 @@ The player builds a traditional yurt from scratch using realistic physics for ha
 
 ## Prototype screenshots
 
-![Yurt prototype view 1](shot1.png)  
+![Yurt prototype view 1](shot1.<img width="1064" height="686" alt="IMG_5185" src="https://github.com/user-attachments/assets/28bb51f0-ab1a-4e9f-880a-79b09e97d052" />
+<img width="1058" height="599" alt="IMG_5186" src="https://github.com/user-attachments/assets/78199799-5be4-4b2a-bda7-41eef4c9eb99" />
+png)  
 *Overview of the core building scene with active physics objects.*
 
 ![Yurt prototype view 2](shot2.png)  
